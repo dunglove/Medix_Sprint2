@@ -1,0 +1,609 @@
+/* Import Be Vietnam Pro Font */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Registration Form Styles */
+.registration-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: transparent;
+  min-height: 100vh;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.registration-form {
+  background: white;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(33,150,243, 0.18);
+  border: 2px solid #e3f2fd;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  transition: box-shadow 0.3s;
+}
+
+.registration-form:hover {
+  box-shadow: 0 40px 100px 0 rgba(33, 150, 243, 0.23);
+}
+
+/* Header section - EXACT COPY from doctor-register.module.css with higher specificity */
+.registration-form .form-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.registration-form .form-header h1 {
+  color: #1976d2 !important;
+  font-size: 2.6rem !important;
+  font-weight: 800 !important;
+  margin-bottom: 5px !important;
+  letter-spacing: 1px !important;
+}
+
+.registration-form .form-header p {
+  color: #e53935 !important;
+  font-size: 1.1rem !important;
+  margin-bottom: 0 !important;
+  margin-top: 0 !important;
+  font-weight: 500 !important;
+  font-family: 'Be Vietnam Pro', sans-serif !important;
+}
+
+/* Two-column layout */
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.form-column {
+  min-height: 100%;
+}
+
+.left-column {
+  border-right: 1px solid #e9ecef;
+  padding-right: 30px;
+}
+
+.right-column {
+  padding-left: 10px;
+}
+
+/* Form footer spanning both columns */
+.form-footer {
+  grid-column: 1 / -1;
+  border-top: 1px solid #e9ecef;
+  padding-top: 10px;
+}
+
+.form-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1565c0;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #4fc3f7;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.form-group {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 400;
+  color: #1565c0;
+  font-size: 14px;
+  position: relative;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  transition: color 0.2s;
+}
+
+.form-group:focus-within label {
+  color: #0288d1;
+  font-weight: 700;
+}
+
+/* Required field indicator */
+.form-group label.required::after {
+  content: " *";
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 18px 18px;
+  border: 2px solid #bbdefb;
+  border-radius: 16px;
+  font-size: 16px;
+  background: #f9fafb;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+/* Placeholder text styling - màu xám nhạt */
+.form-group input::placeholder,
+.form-group textarea::placeholder,
+.form-group select::placeholder {
+  color: #a0a0a0;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #4fc3f7;
+  box-shadow: 0 0 0 3px rgba(33,150,243,0.11);
+  outline: none;
+  background: #fff;
+}
+
+.form-group input.error,
+.form-group textarea.error,
+.form-group select.error {
+  border-color: #e74c3c;
+  background-color: #fdf2f2;
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.form-group input.success,
+.form-group textarea.success,
+.form-group select.success {
+  border-color: #27ae60;
+  background-color: #f8fff8;
+  box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.1);
+}
+
+.error-message {
+  color: #e74c3c !important;
+  font-size: 12px !important;
+  margin-top: 4px !important;
+  display: block !important;
+  font-weight: 500 !important;
+  background-color: #fdf2f2 !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  font-family: 'Be Vietnam Pro', sans-serif !important;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-group select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  padding-right: 40px;
+  appearance: none;
+}
+
+/* Radio buttons */
+.radio-group {
+  display: flex;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.radio-option input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  margin-right: 8px;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom {
+  border-color: #3498db;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background-color: #3498db;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+/* Password strength indicator */
+.password-strength {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.strength-indicator {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+}
+
+.strength-bar {
+  height: 4px;
+  flex: 1;
+  background-color: #e0e0e0;
+  border-radius: 2px;
+  transition: background-color 0.3s ease;
+}
+
+.strength-bar.filled {
+  background-color: #27ae60;
+}
+
+.strength-text {
+  font-size: 12px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.strength-text.very-weak {
+  color: #e74c3c;
+}
+
+.strength-text.weak {
+  color: #f39c12;
+}
+
+.strength-text.medium {
+  color: #f1c40f;
+}
+
+.strength-text.strong {
+  color: #27ae60;
+}
+
+/* Password requirements */
+.password-requirements {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+}
+
+.password-requirements h4 {
+  font-size: 13px;
+  color: #6c757d;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.requirement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.requirement {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #6c757d;
+  transition: color 0.3s ease;
+}
+
+.requirement.met {
+  color: #27ae60;
+}
+
+.check-icon {
+  font-size: 10px;
+  font-weight: bold;
+  width: 12px;
+  text-align: center;
+}
+
+.requirement.met .check-icon {
+  color: #27ae60;
+}
+
+.requirement:not(.met) .check-icon {
+  color: #e74c3c;
+}
+
+/* Email Input Group with Button - Registration Page */
+.reg-email-input-group {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.reg-email-input-group .form-control {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.reg-verify-email-btn {
+  background: linear-gradient(135deg, #42a5f5, #1976d2);
+  color: white;
+  border: none;
+  padding: 32px 20px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(66, 165, 245, 0.3);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-width: 160px;
+  height: 54px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reg-verify-email-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #64b5f6, #0d47a1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(66, 165, 245, 0.4);
+}
+
+.reg-verify-email-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.reg-verify-email-btn.checking {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Verification Code Section - Registration Page */
+.reg-verification-code-section {
+  margin-top: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f8f9ff, #e3f2fd);
+  border: 2px solid #e3f2fd;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(33, 150, 243, 0.12);
+}
+
+.reg-verification-info {
+  margin-bottom: 12px;
+}
+
+.reg-verification-info .info-text {
+  font-size: 13px;
+  color: #1565c0;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.reg-verification-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.reg-verification-code-input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 2px solid #e3f2fd;
+  border-radius: 12px;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 600;
+  background: white;
+  transition: all 0.3s ease;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.reg-verification-code-input:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 0 3px rgba(66, 165, 245, 0.15);
+  outline: none;
+}
+
+.reg-verify-code-btn {
+  background: linear-gradient(135deg, #42a5f5, #1976d2);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(66, 165, 245, 0.3);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.reg-verify-code-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #64b5f6, #0d47a1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(66, 165, 245, 0.4);
+}
+
+.reg-verify-code-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Resend Section - Registration Page */
+.reg-resend-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #e3f2fd;
+}
+
+.reg-resend-text {
+  font-size: 12px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.reg-resend-btn {
+  background: linear-gradient(135deg, #ff7043, #ff5722);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(255, 112, 67, 0.3);
+  transition: all 0.3s ease;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.reg-resend-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ff5722, #d84315);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 112, 67, 0.4);
+}
+
+.reg-resend-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  background: linear-gradient(135deg, #bdbdbd, #9e9e9e);
+}
+
+
+.password-match {
+  margin-top: 8px;
+}
+
+.match-text {
+  font-size: 12px;
+  color: #27ae60;
+  font-weight: 500;
+}
+
+/* Terms & Conditions - EXACT COPY from doctor-register.module.css with higher specificity */
+.registration-form .terms-section {
+  margin: 30px 0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: #f1f6ff;
+}
+
+.registration-form .checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.registration-form .checkbox-wrapper input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: #1976d2;
+}
+
+.registration-form .terms-text {
+  font-size: 13.5px;
+  color: #374151;
+}
+
+.registration-form .terms-link {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.registration-form .terms-link:hover {
+  text-decoration: underline;
+}
+
+/* Submit section - EXACT COPY from doctor-register.module.css with higher specificity */
+.registration-form .submit-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.registration-form .btn-submit {
+  background: linear-gradient(135deg, #42a5f5, #1976d2) !important;
+  color: white !important;
+  border: none !important;
+  padding: 14px 60px !important;
+  border-radius: 12px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px !important;
+  cursor: pointer !important;
+  box-shadow: 0 10px 24px rgba(66, 165, 245, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.registration-form .btn-submit:hover {
+  background: linear-gradient(135deg, #64b5f6, #0d47a1) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 28px rgba(66, 165, 245, 0.4) !important;
+}
+
+/* Login link - EXACT COPY from doctor-register.module.css with higher specificity */
+.registration-form .login-link-section {
+  margin-top: 22px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.registration-form .login-link {
+  color: #1976d2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.registration-form .login-link:hover {
+  text-decoration: underline;
+}
+

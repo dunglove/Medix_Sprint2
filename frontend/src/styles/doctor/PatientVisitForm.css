@@ -1,0 +1,238 @@
+.patient-visit-form {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.form-header {
+  background: #f9fafb;
+  border: 2px solid #2563eb;
+  padding: 16px 24px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.form-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+}
+
+.header-info {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  font-size: 14px;
+}
+
+.form-section {
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.section-content {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.form-column {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-column.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.form-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.prescription-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.btn-add-medicine {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-add-medicine:hover {
+  background: #059669;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px 24px;
+  font-size: 14px;
+}
+
+.info-item {
+  padding: 4px 0;
+}
+
+.info-item.full-span {
+  grid-column: 1 / -1;
+}
+
+.info-value-box {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 14px;
+  min-height: 46px; /* Match textarea height */
+  color: #374151;
+}
+
+.form-footer {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.doctor-signature {
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.doctor-signature p {
+  margin: 2px 0;
+}
+
+.doctor-signature strong {
+  color: #1f2937;
+}
+
+.btn-submit {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 48px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background: #1d4ed8;
+}
+
+/* Styles for button container */
+.button-group {
+  display: flex;
+  gap: 1rem; /* Space between buttons */
+  justify-content: flex-end; /* Align buttons to the right */
+  align-items: center;
+}
+
+/* Secondary button style */
+.btn-secondary {
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db; /* Gray border */
+  background-color: #ffffff; /* White background */
+  color: #374151; /* Dark gray text */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #f9fafb; /* Slightly grayer on hover */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 768px) {
+  .patient-visit-form {
+    padding: 16px;
+  }
+
+  .form-header h1 {
+    font-size: 20px;
+  }
+
+  .header-info {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .section-grid, .info-grid {
+    grid-template-columns: 1fr;
+  }
+}

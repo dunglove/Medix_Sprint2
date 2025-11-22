@@ -1,0 +1,4951 @@
+/* Page Wrapper */
+.pageWrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fafbfc 0%, #f5f7fa 50%, #fafbfc 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 20s ease infinite;
+  }
+  
+  @keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  
+  /* Breadcrumb */
+  .breadcrumb {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  .breadcrumbLink {
+    background: none;
+    border: none;
+    color: #667eea;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+  
+  .breadcrumbLink:hover {
+    background: rgba(102, 126, 234, 0.1);
+    color: #5568d3;
+  }
+  
+  .breadcrumbLink i {
+    font-size: 16px;
+  }
+  
+  .breadcrumb > i {
+    color: #cbd5e1;
+    font-size: 12px;
+  }
+  
+  .breadcrumbCurrent {
+    color: #475569;
+    font-weight: 600;
+  }
+  
+  /* Container */
+  .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+  }
+  
+  /* Hero Section */
+  .heroSection {
+    margin-bottom: 32px;
+    animation: slideUp 0.8s ease-out;
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .doctorProfileCard {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    display: flex;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .doctorProfileCard:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+  }
+  
+  .doctorProfileCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .profileLeft {
+    flex-shrink: 0;
+  }
+  
+  .avatarWrapper {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .doctorProfileCard:hover .avatarWrapper {
+    transform: scale(1.02);
+  }
+
+  .doctorAvatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.2);
+    border: 4px solid white;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .doctorProfileCard:hover .doctorAvatar {
+    box-shadow: 0 12px 40px rgba(102, 126, 234, 0.3);
+  }
+  
+  .avatarPlaceholder {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 4px solid white;
+  }
+  
+  .avatarPlaceholder i {
+    font-size: 80px;
+    color: #cbd5e1;
+  }
+  
+  .verifiedBadge {
+    position: absolute;
+    bottom: -8px;
+    right: -8px;
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4);
+    border: 4px solid white;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+  }
+  
+  .verifiedBadge i {
+    font-size: 28px;
+    color: white;
+  }
+  
+  .profileRight {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .doctorHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .titleSection {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .doctorLabel {
+    font-size: 14px;
+    font-weight: 600;
+    color: #667eea;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .doctorName {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+  }
+  
+  .ratingSection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .ratingStars {
+    display: flex;
+    gap: 4px;
+  }
+  
+  .starFilled {
+    color: #fbbf24;
+    font-size: 20px;
+  }
+  
+  .starHalf {
+    color: #fbbf24;
+    font-size: 20px;
+  }
+  
+  .starEmpty {
+    color: #e2e8f0;
+    font-size: 20px;
+  }
+  
+  .ratingInfo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+  }
+  
+  .ratingNumber {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 18px;
+  }
+  
+  .ratingDivider {
+    color: #cbd5e1;
+  }
+  
+  .reviewCount {
+    color: #64748b;
+    font-weight: 500;
+  }
+  
+  .infoGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .infoCard {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.8) 0%, rgba(241, 245, 249, 0.6) 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.3s ease;
+  }
+  
+  .infoCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+    border-color: rgba(102, 126, 234, 0.3);
+  }
+  
+  .infoIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  }
+  
+  .infoIcon i {
+    font-size: 22px;
+    color: white;
+  }
+  
+  .infoContent {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .infoLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .infoValue {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .infoPriceValue {
+    font-size: 18px;
+    font-weight: 700;
+    color: #10b981;
+  }
+  
+  .bookNowButton {
+    width: 100%;
+    padding: 16px 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .bookNowButton::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.6s ease;
+  }
+  
+  .bookNowButton:hover::before {
+    left: 100%;
+  }
+  
+  .bookNowButton:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(102, 126, 234, 0.4);
+  }
+  
+  .bookNowButton:active {
+    transform: translateY(-1px);
+  }
+  
+  .bookNowButton i {
+    font-size: 20px;
+  }
+  
+  /* Tabs Section */
+  .tabsSection {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    animation: fadeInUp 0.8s ease-out 0.2s both;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .tabButtons {
+    display: flex;
+    padding: 8px;
+    background: #f8fafc;
+    gap: 8px;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+  }
+  
+  .tabButton {
+    flex: 1;
+    padding: 16px 24px;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  .tabButton i {
+    font-size: 18px;
+  }
+  
+  .tabButton:hover:not(.active) {
+    background: #f1f5f9;
+    color: #475569;
+  }
+  
+  .tabButton.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  }
+  
+  .tabContent {
+    padding: 32px;
+  }
+  
+  /* Bio Tab */
+  .bioTab {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .bioCard {
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.5) 0%, rgba(241, 245, 249, 0.3) 100%);
+    border-radius: 20px;
+    border: 1px solid rgba(226, 232, 240, 0.5);
+  }
+  
+  .sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 20px 0;
+  }
+  
+  .sectionTitle i {
+    font-size: 24px;
+    color: #667eea;
+  }
+  
+  .bioText {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+    margin: 0;
+  }
+  
+  /* Booking Tab */
+  .bookingTab {
+    animation: fadeIn 0.6s ease-out;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .bookingTab * {
+    font-family: inherit;
+  }
+  
+  .bookingLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  
+  .calendarSection,
+  .timeslotsSection {
+    background: white;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 0.5s ease-out;
+    margin-bottom: 24px;
+    width: 100%;
+  }
+
+  .calendarSection {
+    padding: 40px;
+  }
+
+  .timeslotsSection {
+    padding: 40px;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .calendarSection::before,
+  .timeslotsSection::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+
+  .calendarSection:hover::before,
+  .timeslotsSection:hover::before {
+    opacity: 1;
+  }
+
+  .calendarSection:hover,
+  .timeslotsSection:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+  }
+  
+  .sectionHeader {
+    margin-bottom: 32px;
+  }
+
+  .sectionHeaderContent {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .sectionIconWrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+  }
+
+  .sectionIconWrapper i {
+    font-size: 24px;
+    color: white;
+  }
+
+  .sectionHeader h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 6px 0;
+    line-height: 1.3;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .sectionSubtitle {
+    font-size: 15px;
+    color: #64748b;
+    margin: 0;
+    font-weight: 500;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+  
+  .calendarContainer {
+    background: linear-gradient(135deg, #fafbfc 0%, #f8fafc 100%);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .calendarContainer::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(102, 126, 234, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* Calendar Month Header */
+  .calendarMonthHeader {
+    text-align: center;
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid rgba(226, 232, 240, 0.8);
+    position: relative;
+  }
+
+  .calendarMonthHeader::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+  }
+
+  .calendarMonthTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  /* Calendar Weekdays Header */
+  .calendarWeekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .weekdayHeader {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    padding: 10px 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-radius: 12px;
+    border: 2px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.3s ease;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    height: auto;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .weekdayHeader:hover {
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    color: #1e293b;
+  }
+
+  /* Calendar Dates Grid */
+  .calendarDatesGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+  }
+
+  /* Calendar Date Cell */
+  .calendarDateCell {
+    aspect-ratio: 1;
+    min-height: 80px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    background: white;
+    color: #475569;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .calendarDateCell:not(.unavailable):not(:disabled) {
+    background: white;
+    color: #475569;
+  }
+
+  .calendarDateCell::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(102, 126, 234, 0.1);
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease;
+  }
+
+  .calendarDateCell:hover:not(:disabled):not(.unavailable):not(.past)::after {
+    width: 100%;
+    height: 100%;
+  }
+
+  .calendarDateCell:hover:not(:disabled):not(.unavailable):not(.past) {
+    background: #f8fafc;
+    border-color: #667eea;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.2);
+    z-index: 1;
+  }
+
+  .calendarDateCell.today:hover:not(:disabled):not(.unavailable) {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2), 0 6px 20px rgba(59, 130, 246, 0.3);
+    z-index: 1;
+  }
+
+  .calendarDateCell.selected {
+    background: linear-gradient(135deg, #0288d1 0%, #1565c0 100%);
+    border-color: #0288d1;
+    color: rgb(255, 255, 255);
+    box-shadow: 0 6px 24px rgba(2, 136, 209, 0.4), 0 0 0 2px rgba(2, 136, 209, 0.2);
+    transform: translateY(-2px) scale(1.03);
+    z-index: 2;
+    animation: selectPulse 0.4s ease-out;
+  }
+
+  @keyframes selectPulse {
+    0% {
+      transform: translateY(-2px) scale(1);
+    }
+    50% {
+      transform: translateY(-2px) scale(1.05);
+    }
+    100% {
+      transform: translateY(-2px) scale(1.03);
+    }
+  }
+
+  .calendarDateCell.today {
+    border: 2px solid #3b82f6;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    color: #1e40af;
+    font-weight: 700;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2), 0 4px 16px rgba(59, 130, 246, 0.25);
+    position: relative;
+    z-index: 1;
+    min-height: 80px;
+  }
+
+  .calendarDateCell.today.selected {
+    background: linear-gradient(135deg, #0288d1 0%, #1565c0 100%);
+    border-color: #0288d1;
+    color: white;
+    box-shadow: 0 0 0 2px rgba(2, 136, 209, 0.3), 0 6px 20px rgba(2, 136, 209, 0.4);
+  }
+
+  .todayRing {
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 2px solid #3b82f6;
+    border-radius: 16px;
+    animation: pulseRing 3s ease-in-out infinite;
+    pointer-events: none;
+    opacity: 0.3;
+    box-sizing: border-box;
+  }
+
+  .calendarDateCell.today.selected .todayRing {
+    border-color: rgba(255, 255, 255, 0.5);
+    opacity: 0.4;
+  }
+
+  @keyframes pulseRing {
+    0%, 100% {
+      opacity: 0.3;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.15;
+      transform: scale(1.01);
+    }
+  }
+
+  .calendarDateCell.unavailable,
+  .calendarDateCell.past,
+  .calendarDateCell:disabled {
+    background: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+    color: #cbd5e1 !important;
+    cursor: not-allowed !important;
+    opacity: 0.5;
+  }
+
+  .calendarDateCell.unavailable:hover,
+  .calendarDateCell.past:hover,
+  .calendarDateCell:disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    background: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  .calendarDateCell .dateNumber {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: inherit;
+    position: relative;
+    z-index: 3;
+    transition: all 0.3s ease;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .calendarDateCell.today .dateNumber {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1e40af;
+  }
+
+  .calendarDateCell.selected .dateNumber {
+    color: #6a5acd !important;
+    font-weight: 800;
+    transform: scale(1.15);
+    font-size: 26px;
+  }
+
+  .calendarDateCell.today.selected .dateNumber {
+    color: #ffffff !important;
+    font-weight: 900;
+    transform: scale(1.15);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4), 0 0 6px rgba(0, 0, 0, 0.3);
+    font-size: 28px;
+  }
+
+
+  .availableDot {
+    position: absolute;
+    bottom: 10px;
+    width: 10px;
+    height: 10px;
+    background: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    z-index: 3;
+    animation: dotPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes dotPulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.2);
+      opacity: 0.8;
+    }
+  }
+
+  .calendarDateCell.selected .availableDot {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.4);
+    animation: none;
+  }
+
+  .calendarDateCell.today .availableDot {
+    background: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  }
+
+  .calendarDateCell.today.selected .availableDot {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.4);
+    animation: none;
+  }
+
+  .calendarDateCellEmpty {
+    aspect-ratio: 1;
+    min-height: 80px;
+    background: transparent;
+  }
+
+  /* Date Card */
+  .dateCard {
+    min-width: 100px;
+    flex: 1;
+    max-width: 140px;
+    padding: 16px 12px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .dateCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+  }
+
+  .dateCard:hover:not(:disabled):not(.unavailable) {
+    border-color: #667eea;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+  }
+
+  .dateCard:hover:not(:disabled):not(.unavailable)::before {
+    transform: scaleX(1);
+  }
+
+  .dateCard.selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: transparent;
+    color: white;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+    transform: translateY(-4px);
+  }
+
+  .dateCard.selected::before {
+    transform: scaleX(1);
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .dateCard.today {
+    border-color: #3b82f6;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  }
+
+  .dateCard.today.selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: transparent;
+  }
+
+  .dateCard.unavailable {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    color: #cbd5e1;
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  .dateCard.unavailable:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .dateCard:disabled {
+    cursor: not-allowed;
+  }
+
+  .dateCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 4px;
+  }
+
+  .dayName {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+  }
+
+  .dateCard.selected .dayName {
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .todayBadge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 6px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+
+  .dateCard.selected .todayBadge {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .dateNumber {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: #1e293b;
+  }
+
+  .dateCard.selected .dateNumber {
+    color: white;
+  }
+
+  .dateMonth {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .dateCard.selected .dateMonth {
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .availableIndicator {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #10b981;
+    border-radius: 50%;
+    color: white;
+    font-size: 12px;
+  }
+
+  .dateCard.selected .availableIndicator {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .unavailableIndicator {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ef4444;
+    border-radius: 50%;
+    color: white;
+    font-size: 12px;
+  }
+  
+  .calendarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .calendarNav {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+    color: #475569;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: all 0.3s ease;
+  }
+  
+  .calendarNav:hover {
+    border-color: #667eea;
+    color: #667eea;
+    background: #f8fafc;
+    transform: scale(1.05);
+  }
+  
+  .calendarMonth {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+  }
+  
+  .calendarGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .calendarWeekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+  
+  .weekday {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    padding: 8px 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .calendarDates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+  }
+  
+  .calendarDate {
+    aspect-ratio: 1;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: white;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .calendarDate:hover:not(:disabled):not(.unavailable) {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    transform: scale(1.05);
+  }
+  
+  .calendarDate.selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    transform: scale(1.05);
+  }
+  
+  .calendarDate.unavailable {
+    background: #f8fafc;
+    color: #cbd5e1;
+    cursor: not-allowed;
+  }
+  
+  .calendarDate.otherMonth {
+    background: transparent;
+    color: #cbd5e1;
+  }
+
+  
+  .calendarDate.today {
+    border-color: #3b82f6;
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    color: #1d4ed8;
+    font-weight: 700;
+  }
+  
+  .calendarDate.today.selected {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+  }
+  
+  .calendarLegend {
+    margin-top: 12px;
+    padding: 8px 0;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .legendItem {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #64748b;
+  }
+  
+  .legendColor {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8px;
+  }
+  
+  .todayLegend {
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    border: 1px solid #3b82f6;
+  }
+  
+
+  
+  .unavailableLegend {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+  }
+  
+  .timeSlotLegend {
+    margin-top: 8px;
+    padding: 8px 0;
+    border-top: 1px solid #f1f5f9;
+  }
+  
+  .legendTitle {
+    font-size: 12px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+  }
+  
+
+  
+  .timeslotsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  /* Time Slot Group */
+  .timeSlotGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    background: linear-gradient(135deg, #fafbfc 0%, #f8fafc 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .timeSlotGroup::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .timeSlotGroup:hover::before {
+    opacity: 1;
+  }
+
+  .timeSlotGroupHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  .timeSlotGroupIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 3px 10px rgba(102, 126, 234, 0.25);
+    animation: iconFloat 3s ease-in-out infinite;
+  }
+
+  .timeSlotGroupIcon i {
+    font-size: 20px;
+    color: white;
+  }
+
+  .timeSlotGroupContent {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .timeSlotGroupTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .timeSlotGroupSubtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+    font-weight: 500;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+  
+  .selectedDateInfo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    border-radius: 18px;
+    border: 2px solid rgba(102, 126, 234, 0.25);
+    margin-bottom: 24px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: slideIn 0.5s ease-out;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .selectedDateInfo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+  }
+
+  .selectedDateInfo:hover::before {
+    left: 100%;
+  }
+
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .selectedDateInfo:hover {
+    border-color: rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+  }
+
+  .selectedDateIcon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.35);
+    position: relative;
+    z-index: 1;
+    animation: iconBounce 0.6s ease-out;
+  }
+
+  @keyframes iconBounce {
+    0% {
+      transform: scale(0);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .selectedDateIcon i {
+    font-size: 26px;
+    color: white;
+  }
+
+  .selectedDateText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .selectedDateLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .selectedDateValue {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.4;
+  }
+  
+
+  
+  .availableTag {
+    background: #dcfce7;
+    color: #166534;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  
+  .unavailableTag {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  
+  .timeslotsHeader {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(226, 232, 240, 0.8);
+    position: relative;
+  }
+
+  .timeslotsHeader::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, #0288d1 0%, #1565c0 100%);
+    border-radius: 2px;
+  }
+
+  .availableSlotsCount {
+    font-size: 15px;
+    font-weight: 600;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: inherit;
+  }
+
+  .availableSlotsCount::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    animation: dotPulse 2s ease-in-out infinite;
+  }
+
+  .timeslotsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .timeslot {
+    padding: 12px 14px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    background: white;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    min-height: 65px;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  }
+
+  .timeslot::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+  }
+
+  .timeslot::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(102, 126, 234, 0.1);
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease, height 0.3s ease;
+  }
+
+  .timeslot:hover:not(.selected)::after {
+    width: 100%;
+    height: 100%;
+  }
+
+  .timeslotContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .timeslot i {
+    font-size: 18px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .timeslot.selected i {
+    color: white;
+  }
+
+  .timeslot:hover:not(.selected) {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-color: #667eea;
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+    z-index: 1;
+  }
+
+  .timeslot:hover:not(.selected)::before {
+    transform: scaleX(1);
+  }
+
+  .timeslot.selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: #667eea;
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.35), 0 0 0 1.5px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px) scale(1.02);
+    z-index: 2;
+    animation: slotSelect 0.3s ease-out;
+  }
+
+  @keyframes slotSelect {
+    0% {
+      transform: translateY(-2px) scale(1);
+    }
+    50% {
+      transform: translateY(-2px) scale(1.03);
+    }
+    100% {
+      transform: translateY(-2px) scale(1.02);
+    }
+  }
+
+  .timeslot.selected::before {
+    transform: scaleX(1);
+    background: rgba(255, 255, 255, 0.3);
+    height: 100%;
+    opacity: 0.2;
+  }
+
+  .timeslot.selected i {
+    transform: scale(1.1) rotate(5deg);
+    animation: iconSpin 0.3s ease-out;
+  }
+
+  @keyframes iconSpin {
+    0% {
+      transform: scale(1) rotate(0deg);
+    }
+    50% {
+      transform: scale(1.15) rotate(8deg);
+    }
+    100% {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+
+  .timeslotBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 12px;
+    background: rgba(59, 130, 246, 0.12);
+    color: #3b82f6;
+    border-radius: 10px;
+    margin-top: 6px;
+    position: relative;
+    z-index: 2;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+  }
+
+  .timeslot.selected .timeslotBadge {
+    background: rgba(255, 255, 255, 0.25);
+    color: white;
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  
+
+  
+
+  
+  .timeText {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .timeslot.selected .timeText {
+    color: white;
+    font-weight: 700;
+  }
+  
+  .noDateSelected,
+  .noSlotsMessage {
+    text-align: center;
+    padding: 60px 20px;
+    color: #94a3b8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .noDateIcon,
+  .noSlotsIcon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .noDateIcon i,
+  .noSlotsIcon i {
+    font-size: 40px;
+    color: #cbd5e1;
+  }
+
+  .noDateSelected h4,
+  .noSlotsMessage h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #475569;
+    margin: 0;
+  }
+
+  .noDateSelected p,
+  .noSlotsMessage p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+    max-width: 300px;
+    line-height: 1.6;
+  }
+  
+  .bookingConfirmation {
+    margin-top: 24px;
+    animation: slideUp 0.6s ease-out;
+  }
+  
+  .bookingSummary {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    position: relative;
+    overflow: hidden;
+    animation: slideUp 0.6s ease-out;
+    width: 100%;
+  }
+
+  .bookingSummary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  }
+
+  .bookingSummary::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(102, 126, 234, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .summaryHeader {
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid rgba(241, 245, 249, 0.8);
+    position: relative;
+    z-index: 1;
+  }
+
+  .summaryHeader::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+  }
+
+  .summaryHeaderContent {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .summaryIconWrapper {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.35);
+    position: relative;
+    animation: iconFloat 3s ease-in-out infinite;
+  }
+
+  @keyframes iconFloat {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-5px);
+    }
+  }
+
+  .summaryIconWrapper i {
+    font-size: 28px;
+    color: white;
+  }
+
+  .summaryHeader h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 6px 0;
+    line-height: 1.3;
+    font-family: inherit;
+  }
+
+  .summarySubtitle {
+    font-size: 15px;
+    color: #64748b;
+    margin: 0;
+    font-weight: 500;
+    font-family: inherit;
+  }
+
+  /* Doctor Information Card */
+  .doctorInfoCard {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.05) 100%);
+    border-radius: 20px;
+    border: 2px solid rgba(102, 126, 234, 0.15);
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+    animation: cardFadeIn 0.5s ease-out 0.05s backwards;
+  }
+
+  .doctorInfoCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+  }
+
+  .doctorInfoCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(102, 126, 234, 0.15);
+    border-color: rgba(102, 126, 234, 0.3);
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.12) 0%, rgba(118, 75, 162, 0.08) 100%);
+  }
+
+  .doctorInfoCard:hover::before {
+    transform: scaleX(1);
+  }
+
+  .doctorInfoAvatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s ease;
+  }
+
+  .doctorInfoCard:hover .doctorInfoAvatar {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 10px 24px rgba(102, 126, 234, 0.4);
+  }
+
+  .doctorInfoAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+  }
+
+  .doctorInfoAvatar i {
+    font-size: 48px;
+    color: white;
+  }
+
+  .doctorInfoContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .doctorInfoName {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.3;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .doctorInfoEducation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    border: 1px solid rgba(102, 126, 234, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .doctorInfoCard:hover .doctorInfoEducation {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(102, 126, 234, 0.3);
+    transform: translateX(4px);
+  }
+
+  .doctorInfoEducation i {
+    font-size: 18px;
+    color: #667eea;
+    flex-shrink: 0;
+  }
+
+  .doctorInfoEducation span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.4;
+  }
+
+  .doctorInfoBadge {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+    transition: all 0.4s ease;
+  }
+
+  .doctorInfoCard:hover .doctorInfoBadge {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.4);
+  }
+
+  .doctorInfoBadge i {
+    font-size: 20px;
+    color: white;
+  }
+
+  .summaryCards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 32px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .summaryCard {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.8) 0%, rgba(241, 245, 249, 0.6) 100%);
+    border-radius: 18px;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    animation: cardFadeIn 0.5s ease-out backwards;
+  }
+
+  .summaryCard:nth-child(1) { animation-delay: 0.1s; }
+  .summaryCard:nth-child(2) { animation-delay: 0.2s; }
+  .summaryCard:nth-child(3) { animation-delay: 0.3s; }
+  .summaryCard:nth-child(4) { animation-delay: 0.4s; }
+  .summaryCard:nth-child(5) { animation-delay: 0.5s; }
+  .summaryCard:nth-child(6) { animation-delay: 0.6s; }
+
+  @keyframes cardFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .summaryCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+    transform: scaleY(0);
+    transition: transform 0.4s ease;
+  }
+
+  .summaryCard::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(102, 126, 234, 0.05);
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease;
+  }
+
+  .summaryCard:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+    border-color: rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, rgba(248, 250, 252, 1) 0%, rgba(241, 245, 249, 0.8) 100%);
+  }
+
+  .summaryCard:hover::before {
+    transform: scaleY(1);
+  }
+
+  .summaryCard:hover::after {
+    width: 200%;
+    height: 200%;
+  }
+
+  .summaryCardIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.3);
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s ease;
+  }
+
+  .summaryCard:hover .summaryCardIcon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+  }
+
+  .summaryCardIcon i {
+    font-size: 22px;
+    color: white;
+  }
+
+  .summaryCardAvatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.3);
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s ease;
+    overflow: hidden;
+  }
+
+  .summaryCard:hover .summaryCardAvatar {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+  }
+
+  .summaryCardAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+  }
+
+  .summaryCardAvatar i {
+    font-size: 28px;
+    color: white;
+  }
+
+  .summaryCardContent {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+  }
+
+  .summaryLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: inherit;
+  }
+
+  .summaryValue {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    line-height: 1.5;
+    font-family: inherit;
+  }
+
+  .summaryPrice {
+    font-size: 18px;
+    font-weight: 700;
+    color: #10b981;
+    font-family: inherit;
+  }
+  
+  /* Promotion Code Section */
+  .promotionCodeSection {
+    margin: 24px 0 32px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(249, 250, 251, 0.9) 0%, rgba(243, 244, 246, 0.7) 100%);
+    border-radius: 18px;
+    border: 2px solid rgba(209, 213, 219, 0.6);
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .promotionCodeSection:hover {
+    border-color: rgba(245, 158, 11, 0.4);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.15);
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(249, 250, 251, 0.9) 100%);
+  }
+  
+  .promotionLabelRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .promotionLabel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #92400e;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: inherit;
+    margin: 0;
+  }
+
+  .promotionLabel i {
+    color: #f59e0b;
+    font-size: 18px;
+    animation: tagPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes tagPulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+  
+  .promotionInputGroup {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .promotionInput {
+    flex: 1;
+    padding: 14px 18px;
+    border: 2px solid rgba(209, 213, 219, 0.6);
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1f2937;
+    background: white;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: inherit;
+  }
+
+  .promotionInput:hover:not(:disabled) {
+    border-color: rgba(245, 158, 11, 0.4);
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.1);
+  }
+
+  .promotionInput:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.15), 0 4px 12px rgba(245, 158, 11, 0.1);
+    transform: translateY(-1px);
+  }
+  
+  .promotionInput::placeholder {
+    color: #9ca3af;
+    font-weight: 500;
+    text-transform: none;
+  }
+  
+  .promotionInputError {
+    border-color: #ef4444 !important;
+  }
+  
+  .promotionInputSuccess {
+    border-color: #10b981 !important;
+  }
+  
+  .selectPromoButton {
+    padding: 10px 28px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+    position: relative;
+    overflow: hidden;
+    font-family: inherit;
+  }
+
+  .selectPromoButton:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+
+  .selectPromoButton i {
+    font-size: 16px;
+  }
+  
+  .applyPromoButton {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.25);
+    position: relative;
+    overflow: hidden;
+    font-family: inherit;
+  }
+
+  .applyPromoButton::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease;
+  }
+
+  .applyPromoButton:hover:not(:disabled)::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .applyPromoButton:hover:not(:disabled) {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+  }
+  
+  .applyPromoButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .promotionError {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 10px 14px;
+    background: rgba(254, 226, 226, 0.8);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 8px;
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  .promotionError i {
+    font-size: 16px;
+  }
+  
+  .promotionSuccess {
+    margin-top: 12px;
+    padding: 14px;
+    background: linear-gradient(135deg, rgba(209, 250, 229, 0.9) 0%, rgba(167, 243, 208, 0.7) 100%);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 10px;
+  }
+  
+  .promotionSuccessHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .promotionSuccessHeader i {
+    color: #10b981;
+    font-size: 18px;
+  }
+  
+  .promotionSuccessTitle {
+    color: #047857;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  
+  .promotionDetails {
+    margin-top: 8px;
+  }
+  
+  .promotionName {
+    color: #065f46;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  
+  .promotionDescription {
+    color: #047857;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  .promotionDiscount {
+    color: #10b981;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  
+  /* Final Price Section */
+  .finalPriceSection {
+    margin: 20px 0;
+    padding: 18px;
+    background: linear-gradient(135deg, rgba(236, 254, 255, 0.8) 0%, rgba(207, 250, 254, 0.6) 100%);
+    border: 2px solid rgba(6, 182, 212, 0.3);
+    border-radius: 12px;
+  }
+  
+  .priceBreakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .priceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(148, 163, 184, 0.3);
+  }
+  
+  .priceLabel {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .priceValue {
+    color: #475569;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  
+  .discountValue {
+    color: #ef4444;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  
+  .priceRowTotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0 4px;
+    margin-top: 6px;
+  }
+  
+  .priceLabelTotal {
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .priceValueTotal {
+    color: #10b981;
+    font-size: 20px;
+    font-weight: 800;
+  }
+  
+  .clearPromoButton {
+    position: absolute;
+    right: 8px;
+    background: none;
+    border: none;
+    color: #9ca3af;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    border-radius: 50%;
+  }
+  
+  .clearPromoButton:hover {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+  }
+  
+  .confirmButton,
+  .paymentButton {
+    width: 100%;
+    padding: 18px 28px;
+    border: none;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.3px;
+    font-family: inherit;
+  }
+
+  .confirmButton::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+  }
+
+  .confirmButton:hover::before {
+    width: 400px;
+    height: 400px;
+  }
+
+  .confirmButton {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.35);
+    z-index: 1;
+  }
+
+  .confirmButton:hover:not(:disabled) {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(102, 126, 234, 0.45);
+  }
+
+  .confirmButton:active:not(:disabled) {
+    transform: translateY(-2px) scale(1);
+  }
+
+  .confirmButton i {
+    font-size: 20px;
+  }
+  
+  .paymentButton {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+  }
+  
+  .paymentButton:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(16, 185, 129, 0.4);
+  }
+  
+  .paymentButton:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .buttonSpinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  /* Rating Tab */
+  .ratingTab {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  .ratingOverview {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.5) 0%, rgba(241, 245, 249, 0.3) 100%);
+    border-radius: 20px;
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    margin-bottom: 32px;
+  }
+  
+  .overallRating {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+  }
+  
+  .ratingScore {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+  
+  .ratingScore .ratingNumber {
+    font-size: 64px;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1;
+  }
+  
+  .ratingMax {
+    font-size: 32px;
+    font-weight: 600;
+    color: #94a3b8;
+  }
+  
+  .totalReviews {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    margin: 0;
+  }
+  
+  .ratingBreakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .ratingBarItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .starLabel {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .starLabel i {
+    color: #fbbf24;
+    font-size: 12px;
+  }
+  
+  .ratingBarContainer {
+    flex: 1;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  
+  .ratingBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 6px;
+    transition: width 0.6s ease;
+  }
+  
+  .ratingCount {
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    width: 50px;
+    text-align: right;
+  }
+  
+  .reviewsSection {
+    padding: 32px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+  }
+  
+  .reviewsTitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 24px 0;
+  }
+  
+  .reviewsTitle i {
+    font-size: 24px;
+    color: #667eea;
+  }
+  
+  .reviewsList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .reviewCard {
+    padding: 24px;
+    background: #f8fafc;
+    border-radius: 16px;
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    transition: all 0.3s ease;
+  }
+  
+  .reviewCard:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    transform: translateY(-2px);
+  }
+  
+  .reviewHeader {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .reviewerAvatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  .reviewerAvatar i {
+    font-size: 28px;
+    color: white;
+  }
+  
+  .reviewerInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .reviewerName {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+  }
+  
+  .reviewRating {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .reviewDate {
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 500;
+  }
+  
+  .reviewText {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #475569;
+    margin: 0;
+  }
+  
+  .noReviews {
+    text-align: center;
+    padding: 60px 20px;
+    color: #94a3b8;
+  }
+  
+  .noReviews i {
+    font-size: 64px;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+  }
+  
+  .noReviews p {
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  /* Loading & Error States */
+  .loadingContainer,
+  .errorContainer {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .loadingSpinner {
+    width: 60px;
+    height: 60px;
+    border: 5px solid #e2e8f0;
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+  
+  .loadingContainer p {
+    font-size: 16px;
+    color: #64748b;
+    font-weight: 500;
+  }
+  
+  .errorContainer i {
+    font-size: 80px;
+    color: #ef4444;
+  }
+  
+  .errorContainer h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+  }
+  
+  .backButton {
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  }
+  
+  .backButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+  
+  .backButton i {
+    font-size: 16px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1200px) {
+    .doctorProfileCard {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .profileRight {
+      width: 100%;
+    }
+  
+    .infoGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .ratingOverview {
+      grid-template-columns: 1fr;
+    }
+  
+    .summaryGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 968px) {
+    .container {
+      padding: 0 16px 40px;
+    }
+  
+    .doctorProfileCard {
+      padding: 28px;
+      border-radius: 24px;
+    }
+  
+    .avatarWrapper {
+      width: 160px;
+      height: 160px;
+    }
+  
+    .verifiedBadge {
+      width: 48px;
+      height: 48px;
+    }
+  
+    .verifiedBadge i {
+      font-size: 24px;
+    }
+  
+    .doctorName {
+      font-size: 28px;
+    }
+  
+    .bookingLayout {
+      grid-template-columns: 1fr;
+    }
+
+    .weekViewContainer {
+      justify-content: center;
+    }
+
+    .dateCard {
+      min-width: 90px;
+      max-width: 120px;
+      padding: 14px 10px;
+    }
+
+    .dateNumber {
+      font-size: 28px;
+    }
+  
+    .tabButtons {
+      flex-direction: column;
+    }
+  
+    .tabButton {
+      justify-content: flex-start;
+    }
+  
+    .timeslotsGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .breadcrumb {
+      padding: 16px;
+      font-size: 12px;
+    }
+  
+    .container {
+      padding: 0 12px 32px;
+    }
+  
+    .doctorProfileCard {
+      padding: 20px;
+      gap: 24px;
+    }
+  
+    .avatarWrapper {
+      width: 120px;
+      height: 120px;
+    }
+  
+    .doctorName {
+      font-size: 24px;
+    }
+  
+    .infoGrid {
+      gap: 12px;
+    }
+  
+    .infoCard {
+      padding: 12px 16px;
+    }
+  
+    .infoIcon {
+      width: 40px;
+      height: 40px;
+    }
+  
+    .infoIcon i {
+      font-size: 18px;
+    }
+  
+    .infoValue {
+      font-size: 14px;
+    }
+  
+    .bookNowButton {
+      padding: 14px 20px;
+      font-size: 15px;
+    }
+  
+    .tabContent {
+      padding: 20px;
+    }
+  
+    .calendarSection {
+      padding: 24px;
+    }
+
+    .calendarContainer {
+      padding: 24px;
+    }
+
+    .timeslotsSection {
+      padding: 24px;
+      max-width: 100%;
+    }
+
+    .bookingSummary {
+      padding: 24px;
+      max-width: 100%;
+    }
+
+    .doctorInfoCard {
+      padding: 20px;
+      gap: 16px;
+      flex-direction: row;
+    }
+
+    .doctorInfoAvatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+    }
+
+    .doctorInfoAvatar i {
+      font-size: 40px;
+    }
+
+    .doctorInfoName {
+      font-size: 18px;
+    }
+
+    .doctorInfoEducation {
+      padding: 6px 12px;
+    }
+
+    .doctorInfoEducation span {
+      font-size: 13px;
+    }
+
+    .doctorInfoBadge {
+      width: 36px;
+      height: 36px;
+    }
+
+    .doctorInfoBadge i {
+      font-size: 18px;
+    }
+
+    .calendarWeekdays {
+      gap: 8px;
+    }
+
+    .calendarDatesGrid {
+      gap: 8px;
+    }
+
+    .weekdayHeader {
+      padding: 8px 6px;
+      min-height: 40px;
+      font-size: 12px;
+    }
+
+    .calendarDateCell {
+      min-height: 60px;
+      padding: 6px;
+    }
+
+    .calendarDateCell .dateNumber {
+      font-size: 20px;
+    }
+
+    .calendarDateCell.today .dateNumber {
+      font-size: 22px;
+    }
+
+    .calendarDateCellEmpty {
+      min-height: 60px;
+    }
+
+    .sectionHeaderContent {
+      gap: 12px;
+    }
+
+    .sectionIconWrapper {
+      width: 40px;
+      height: 40px;
+    }
+
+    .sectionIconWrapper i {
+      font-size: 20px;
+    }
+
+    .sectionHeader h3 {
+      font-size: 18px;
+    }
+
+    .sectionSubtitle {
+      font-size: 13px;
+    }
+
+    .calendarContainer {
+      padding: 20px;
+    }
+
+    .calendarMonthTitle {
+      font-size: 18px;
+    }
+
+    .weekdayHeader {
+      font-size: 11px;
+      padding: 10px 2px;
+    }
+
+    .calendarDateCell {
+      min-height: 60px;
+      max-height: 60px;
+      padding: 8px 2px;
+    }
+
+    .calendarDateCell .dateNumber {
+      font-size: 18px;
+    }
+
+    .calendarDateCell.today .dateNumber {
+      font-size: 20px;
+    }
+
+    .selectedDateInfo {
+      padding: 16px;
+      gap: 12px;
+    }
+
+    .selectedDateIcon {
+      width: 44px;
+      height: 44px;
+    }
+
+    .selectedDateIcon i {
+      font-size: 22px;
+    }
+
+    .selectedDateValue {
+      font-size: 15px;
+    }
+
+    .timeSlotGroup {
+      padding: 20px;
+    }
+
+    .timeSlotGroupHeader {
+      gap: 12px;
+    }
+
+    .timeSlotGroupIcon {
+      width: 44px;
+      height: 44px;
+    }
+
+    .timeSlotGroupIcon i {
+      font-size: 22px;
+    }
+
+    .timeSlotGroupTitle {
+      font-size: 16px;
+    }
+
+    .timeSlotGroupSubtitle {
+      font-size: 13px;
+    }
+
+    .timeslotsGrid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .timeslot {
+      padding: 10px 10px;
+      min-height: 60px;
+    }
+
+    .timeslot i {
+      font-size: 16px;
+    }
+
+    .timeText {
+      font-size: 13px;
+    }
+
+    .bookingSummary {
+      padding: 24px;
+    }
+
+    .summaryHeader {
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+    }
+
+    .summaryIconWrapper {
+      width: 48px;
+      height: 48px;
+    }
+
+    .summaryIconWrapper i {
+      font-size: 24px;
+    }
+
+    .summaryHeader h3 {
+      font-size: 20px;
+    }
+
+    .summaryCards {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .summaryCard {
+      padding: 18px;
+      gap: 14px;
+    }
+
+    .summaryCardIcon {
+      width: 42px;
+      height: 42px;
+    }
+
+    .summaryCardIcon i {
+      font-size: 20px;
+    }
+
+    .summaryValue {
+      font-size: 15px;
+    }
+
+    .summaryPrice {
+      font-size: 18px;
+    }
+
+    .promotionCodeSection {
+      padding: 20px;
+      margin: 20px 0 24px;
+    }
+
+    .promotionInput {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+
+    .applyPromoButton {
+      padding: 12px 20px;
+      font-size: 14px;
+      min-width: 90px;
+    }
+  
+    .summaryGrid {
+      gap: 12px;
+    }
+  
+    .summaryItem {
+      padding: 12px 16px;
+    }
+  
+    .ratingOverview {
+      padding: 24px;
+    }
+  
+    .ratingScore .ratingNumber {
+      font-size: 48px;
+    }
+  
+    .ratingMax {
+      font-size: 24px;
+    }
+  
+    .reviewsSection {
+      padding: 20px;
+    }
+  
+    .reviewCard {
+      padding: 16px;
+    }
+  
+    .bioCard {
+      padding: 20px;
+    }
+  
+    .bioText {
+      font-size: 15px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .breadcrumb {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  
+    .doctorProfileCard {
+      padding: 16px;
+    }
+  
+    .doctorName {
+      font-size: 20px;
+    }
+  
+    .ratingSection {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .infoGrid {
+      gap: 10px;
+    }
+  
+    .bookNowButton {
+      font-size: 14px;
+    }
+  
+    .tabButton {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+  
+    .calendarDates {
+      gap: 4px;
+    }
+
+    .calendarDate {
+      font-size: 13px;
+      border-radius: 10px;
+    }
+
+    .calendarContainer {
+      padding: 16px;
+    }
+
+    .calendarMonthTitle {
+      font-size: 18px;
+    }
+
+    .calendarWeekdays {
+      gap: 4px;
+    }
+
+    .weekdayHeader {
+      font-size: 11px;
+      padding: 8px 2px;
+    }
+
+    .calendarDatesGrid {
+      gap: 4px;
+    }
+
+    .calendarSection,
+    .timeslotsSection {
+      padding: 16px;
+      border-radius: 20px;
+    }
+
+    .calendarContainer {
+      padding: 16px;
+      border-radius: 16px;
+    }
+
+    .calendarMonthTitle {
+      font-size: 16px;
+    }
+
+    .weekdayHeader {
+      font-size: 10px;
+      padding: 8px 2px;
+    }
+
+    .calendarDateCell {
+      min-height: 50px;
+      max-height: 50px;
+      padding: 6px 2px;
+      border-radius: 12px;
+    }
+
+    .calendarDateCell .dateNumber {
+      font-size: 16px;
+    }
+
+    .calendarDateCell.today .dateNumber {
+      font-size: 18px;
+    }
+
+    .availableDot {
+      width: 6px;
+      height: 6px;
+      bottom: 6px;
+    }
+
+    .selectedDateInfo {
+      padding: 14px;
+      gap: 10px;
+    }
+
+    .selectedDateIcon {
+      width: 40px;
+      height: 40px;
+    }
+
+    .selectedDateIcon i {
+      font-size: 20px;
+    }
+
+    .selectedDateValue {
+      font-size: 14px;
+    }
+
+    .timeslotsGrid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .timeslot {
+      padding: 12px 14px;
+      min-height: 65px;
+    }
+
+    .bookingSummary {
+      padding: 20px;
+      border-radius: 24px;
+    }
+
+    .doctorInfoCard {
+      padding: 16px;
+      gap: 12px;
+      flex-direction: row;
+    }
+
+    .doctorInfoAvatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+    }
+
+    .doctorInfoAvatar i {
+      font-size: 36px;
+    }
+
+    .doctorInfoName {
+      font-size: 16px;
+    }
+
+    .doctorInfoEducation {
+      padding: 6px 10px;
+      gap: 8px;
+    }
+
+    .doctorInfoEducation i {
+      font-size: 16px;
+    }
+
+    .doctorInfoEducation span {
+      font-size: 12px;
+    }
+
+    .doctorInfoBadge {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+    }
+
+    .doctorInfoBadge i {
+      font-size: 16px;
+    }
+
+    .summaryHeader h3 {
+      font-size: 18px;
+    }
+
+    .summaryCard {
+      padding: 16px;
+    }
+
+    .summaryCardIcon {
+      width: 40px;
+      height: 40px;
+    }
+
+    .summaryCardIcon i {
+      font-size: 18px;
+    }
+
+    .promotionCodeSection {
+      padding: 16px;
+    }
+
+    .promotionLabelRow {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .selectPromoButton {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .promotionInputGroup {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .applyPromoButton {
+      width: 100%;
+    }
+  
+    .confirmButton,
+    .paymentButton {
+      font-size: 15px;
+      padding: 16px 24px;
+    }
+  }
+  
+  /* Smooth transitions for all interactive elements */
+  * {
+    transition-property: transform, box-shadow, background-color, border-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+  }
+  
+  button:focus,
+  input:focus {
+    outline: none;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6a3f8f 100%);
+  }
+
+  /* Confirmation Modal Styles */
+  .modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease;
+  }
+
+  .modalContent {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow: auto;
+    animation: slideUp 0.3s ease;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .modalHeader {
+    padding: 24px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modalHeader h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .modalHeader h3 i {
+    color: #667eea;
+    font-size: 24px;
+  }
+
+  .modalClose {
+    background: none;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #6b7280;
+  }
+
+  .modalClose:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .modalBody {
+    padding: 24px;
+  }
+
+  .confirmInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .doctorInfo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+  }
+
+  .doctorInfo i {
+    font-size: 48px;
+    opacity: 0.9;
+  }
+
+  .doctorInfo .label {
+    font-size: 12px;
+    opacity: 0.9;
+    margin: 0 0 4px 0;
+  }
+
+  .doctorInfo .value {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .appointmentInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .infoItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 12px;
+  }
+
+  .infoItem i {
+    font-size: 24px;
+    color: #667eea;
+    min-width: 32px;
+    text-align: center;
+  }
+
+  .infoItem .label {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0 0 4px 0;
+  }
+
+  .infoItem .value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+  }
+
+  .infoItem .valuePrice {
+    font-size: 18px;
+    font-weight: 700;
+    color: #667eea;
+    margin: 0;
+  }
+
+  .paymentNote {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #fef3c7;
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+    margin-top: 8px;
+  }
+
+  .paymentNote i {
+    color: #f59e0b;
+    font-size: 20px;
+  }
+
+  .paymentNote p {
+    margin: 0;
+    font-size: 14px;
+    color: #92400e;
+  }
+
+  .modalFooter {
+    padding: 20px 24px;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+  }
+
+  .btnCancel,
+  .btnConfirm {
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+  }
+
+  .btnCancel {
+    background: #f3f4f6;
+    color: #6b7280;
+  }
+
+  .btnCancel:hover {
+    background: #e5e7eb;
+    color: #374151;
+  }
+
+  .btnConfirm {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+
+  .btnConfirm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+  }
+
+  .btnConfirm:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  /* Promotion Modal Styles */
+  .promotionModal {
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    animation: slideUp 0.3s ease;
+  }
+
+  .promotionModalHeader {
+    padding: 24px 28px;
+    border-bottom: 2px solid #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #fafbfc 0%, #f8fafc 100%);
+  }
+
+  .promotionModalHeader h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .promotionModalHeader h3 i {
+    color: #667eea;
+    font-size: 26px;
+  }
+
+  .modalCloseButton {
+    background: none;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #6b7280;
+  }
+
+  .modalCloseButton:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+    transform: rotate(90deg);
+  }
+
+  .promotionModalContent {
+    padding: 24px 28px;
+    overflow-y: auto;
+    flex: 1;
+  }
+
+  .promotionLoading,
+  .promotionEmpty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    gap: 16px;
+    color: #6b7280;
+  }
+
+  .promotionLoading p,
+  .promotionEmpty p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .promotionEmpty i {
+    font-size: 48px;
+    color: #d1d5db;
+  }
+
+  .promotionList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .promotionItem {
+    padding: 20px;
+    border: 2px solid #e5e7eb;
+    border-radius: 16px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .promotionItem::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+  }
+
+  .promotionItem:hover {
+    border-color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.15);
+  }
+
+  .promotionItem:hover::before {
+    transform: scaleX(1);
+  }
+
+  .promotionItemSelected {
+    border-color: #667eea;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.2);
+  }
+
+  .promotionItemSelected::before {
+    transform: scaleX(1);
+  }
+
+  .promotionItemHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+
+  .promotionItemIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .promotionItem:hover .promotionItemIcon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.35);
+  }
+
+  .promotionItemIcon i {
+    font-size: 24px;
+    color: white;
+    transition: all 0.3s ease;
+  }
+
+  .promotionItem:hover .promotionItemIcon i {
+    transform: scale(1.1);
+  }
+
+  .promotionItemInfo {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .promotionItemName {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2937;
+    font-family: 'Be Vietnam Pro', sans-serif;
+  }
+
+  .promotionItemCode {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #667eea;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+  }
+
+  .promotionItemDiscount {
+    flex-shrink: 0;
+  }
+
+  .discountBadge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .promotionItem:hover .discountBadge {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.35);
+  }
+
+  .promotionItemDescription {
+    margin: 12px 0 0 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+  }
+
+  .promotionItemFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #f3f4f6;
+  }
+
+  .promotionItemDate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #6b7280;
+    transition: all 0.3s ease;
+  }
+
+  .promotionItem:hover .promotionItemDate {
+    color: #667eea;
+  }
+
+  .promotionItemDate i {
+    font-size: 14px;
+    color: #9ca3af;
+    transition: all 0.3s ease;
+  }
+
+  .promotionItem:hover .promotionItemDate i {
+    color: #667eea;
+    transform: scale(1.1);
+  }
+
+  .promotionItemSelectedBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .promotionItem:hover .promotionItemSelectedBadge {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  }
+
+  .promotionItemSelectedBadge i {
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+
+  .promotionItem:hover .promotionItemSelectedBadge i {
+    transform: rotate(360deg);
+  }
+
+  .promotionModalFooter {
+    padding: 20px 28px;
+    border-top: 2px solid #f3f4f6;
+    display: flex;
+    justify-content: flex-end;
+    background: linear-gradient(135deg, #fafbfc 0%, #f8fafc 100%);
+  }
+
+  .promotionModalFooter .btnCancel {
+    padding: 12px 24px;
+    background: #f3f4f6;
+    color: #1f2937;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .promotionModalFooter .btnCancel:hover {
+    background: #e5e7eb;
+    transform: translateY(-1px);
+  }
+
+/* Success Modal */
+.successModal {
+  background: white;
+  border-radius: 24px;
+  padding: 0;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  animation: modalSlideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  overflow: hidden;
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.successIcon {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.successIcon i {
+  font-size: 80px;
+  color: white;
+  animation: successIconPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s backwards;
+}
+
+@keyframes successIconPop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.successModal h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  text-align: center;
+  margin: 24px 24px 12px;
+  animation: fadeInUp 0.5s ease 0.3s backwards;
+}
+
+.successModal > p {
+  font-size: 16px;
+  color: #6b7280;
+  text-align: center;
+  margin: 0 24px 24px;
+  animation: fadeInUp 0.5s ease 0.4s backwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.appointmentSummary {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  padding: 20px 24px;
+  margin: 0 24px 20px;
+  border-radius: 16px;
+  border: 1px solid #bae6fd;
+  animation: fadeInUp 0.5s ease 0.5s backwards;
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 15px;
+  color: #1f2937;
+}
+
+.summaryItem:not(:last-child) {
+  border-bottom: 1px solid #bae6fd;
+}
+
+.summaryItem i {
+  font-size: 20px;
+  color: #0284c7;
+  width: 24px;
+  text-align: center;
+}
+
+.summaryItem span {
+  font-weight: 500;
+  flex: 1;
+}
+
+.emailNote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  margin: 0 24px 24px;
+  background: #fef3c7;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #92400e;
+  animation: fadeInUp 0.5s ease 0.6s backwards;
+}
+
+.emailNote i {
+  color: #f59e0b;
+  font-size: 16px;
+}
+
+.modalActions {
+  padding: 0 24px 32px;
+  display: flex;
+  justify-content: center;
+  animation: fadeInUp 0.5s ease 0.7s backwards;
+}
+
+.viewAppointmentsBtn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.viewAppointmentsBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.5);
+}
+
+.viewAppointmentsBtn i {
+  font-size: 18px;
+}
+
+/* Responsive Success Modal */
+@media (max-width: 576px) {
+  .successModal {
+    width: 95%;
+    margin: 20px;
+  }
+
+  .successIcon {
+    padding: 30px;
+  }
+
+  .successIcon i {
+    font-size: 60px;
+  }
+
+  .successModal h2 {
+    font-size: 24px;
+  }
+
+  .appointmentSummary {
+    margin: 0 16px 16px;
+    padding: 16px;
+  }
+
+  .emailNote {
+    margin: 0 16px 20px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .modalActions {
+    padding: 0 16px 24px;
+  }
+
+  .viewAppointmentsBtn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+}
+
+/* Confirmation Modal */
+.confirmModal {
+  background: white;
+  border-radius: 24px;
+  max-width: 480px;
+  width: 90%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: modalSlideUp 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+/* New Confirmation Modal Styles */
+.confirmModalHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 28px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+}
+
+.confirmModalIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  backdrop-filter: blur(10px);
+}
+
+.confirmModalIcon i {
+  font-size: 24px;
+  color: white;
+}
+
+.confirmModalHeader h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  flex: 1;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmModalClose {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  flex-shrink: 0;
+}
+
+.confirmModalClose:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+.confirmModalClose i {
+  font-size: 18px;
+}
+
+.confirmModalBody {
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.confirmModalInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.confirmInfoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, rgba(248, 250, 252, 0.8) 0%, rgba(241, 245, 249, 0.6) 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(226, 232, 240, 0.6);
+  transition: all 0.3s ease;
+}
+
+.confirmInfoRow:hover {
+  background: linear-gradient(135deg, rgba(248, 250, 252, 1) 0%, rgba(241, 245, 249, 0.8) 100%);
+  border-color: rgba(102, 126, 234, 0.3);
+  transform: translateX(2px);
+}
+
+.confirmInfoLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmInfoLabel i {
+  color: #667eea;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.confirmInfoValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  text-align: right;
+  max-width: 60%;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  word-break: break-word;
+}
+
+.confirmInfoValuePrice {
+  font-size: 16px;
+  font-weight: 700;
+  color: #667eea;
+  text-align: right;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmModalNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(99, 102, 241, 0.1) 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.confirmModalNote i {
+  color: #667eea;
+  font-size: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.confirmModalNote p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.6;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmModalFooter {
+  padding: 20px 28px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  background: #fafbfc;
+}
+
+.confirmModalCancel {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid #e2e8f0;
+  background: white;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmModalCancel:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #475569;
+  transform: translateY(-1px);
+}
+
+.confirmModalCancel i {
+  font-size: 18px;
+}
+
+.confirmModalConfirm {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.confirmModalConfirm:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.confirmModalConfirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.confirmModalConfirm i {
+  font-size: 18px;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 28px;
+  border-bottom: 1px solid #e5e7eb;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-radius: 20px 20px 0 0;
+}
+
+.modalHeader h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modalHeader h3 i {
+  color: #667eea;
+  font-size: 24px;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #6b7280;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.closeBtn:hover {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.confirmInfo {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.confirmInfo h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 16px 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.infoLabel i {
+  color: #667eea;
+  font-size: 18px;
+  width: 20px;
+  text-align: center;
+}
+
+.infoValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  text-align: right;
+  max-width: 60%;
+}
+
+.infoValuePrice {
+  font-size: 18px;
+  font-weight: 700;
+  color: #667eea;
+  text-align: right;
+}
+
+.confirmNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.confirmNote i {
+  color: #2563eb;
+  font-size: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.confirmNote p {
+  margin: 0;
+  font-size: 14px;
+  color: #1e40af;
+  line-height: 1.6;
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Confirmation Modal */
+@media (max-width: 768px) {
+  .confirmModal {
+    width: 95%;
+    max-width: 100%;
+    margin: 20px;
+  }
+
+  .confirmModalHeader {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .confirmModalIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .confirmModalIcon i {
+    font-size: 20px;
+  }
+
+  .confirmModalHeader h3 {
+    font-size: 18px;
+  }
+
+  .confirmModalClose {
+    width: 32px;
+    height: 32px;
+  }
+
+  .confirmModalBody {
+    padding: 24px 20px;
+    gap: 16px;
+  }
+
+  .confirmModalInfo {
+    gap: 12px;
+  }
+
+  .confirmInfoRow {
+    padding: 12px 14px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .confirmInfoLabel {
+    font-size: 12px;
+  }
+
+  .confirmInfoValue,
+  .confirmInfoValuePrice {
+    max-width: 100%;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .confirmInfoValuePrice {
+    font-size: 15px;
+  }
+
+  .confirmModalNote {
+    padding: 14px;
+  }
+
+  .confirmModalNote p {
+    font-size: 12px;
+  }
+
+  .confirmModalFooter {
+    padding: 16px 20px;
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .confirmModalCancel,
+  .confirmModalConfirm {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+  }
+
+  .modalHeader {
+    padding: 20px;
+  }
+
+  .modalHeader h3 {
+    font-size: 18px;
+  }
+
+  .confirmInfo {
+    padding: 16px;
+  }
+
+  .infoRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .infoValue {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .infoValuePrice {
+    text-align: left;
+  }
+
+  .confirmNote {
+    padding: 12px;
+  }
+
+  .confirmNote p {
+    font-size: 13px;
+  }
+
+  .modalFooter {
+    flex-direction: column-reverse;
+    padding: 16px 20px;
+  }
+
+  .btnCancel,
+  .btnConfirm {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Success Modal Close Button */
+.successCloseBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #6b7280;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.successCloseBtn:hover {
+  background: white;
+  color: #1f2937;
+  transform: rotate(90deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.successModal {
+  position: relative;
+}
+
+/* Medical Info Section */
+.medicalInfoSection {
+  margin-top: 32px;
+  padding: 24px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: 16px;
+  border: 2px solid #bae6fd;
+}
+
+.medicalInfoTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0369a1;
+  margin: 0 0 20px 0;
+}
+
+.medicalInfoTitle i {
+  font-size: 24px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup:last-child {
+  margin-bottom: 0;
+}
+
+.formLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.formLabel i {
+  font-size: 16px;
+  color: #0ea5e9;
+}
+
+.required {
+  color: #ef4444;
+  margin-left: 2px;
+}
+
+.formTextarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #1e293b;
+  background: white;
+  resize: vertical;
+  transition: all 0.3s ease;
+  line-height: 1.6;
+}
+
+.formTextarea:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+.formTextarea::placeholder {
+  color: #94a3b8;
+}
+
+.formHint {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  color: #64748b;
+  font-style: italic;
+}
